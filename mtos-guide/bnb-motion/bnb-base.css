@@ -1,5 +1,5 @@
-/* BNB 기본 스타일 — 시안 v2.2 */
-.bnb{position:absolute;z-index:20;left:0;right:0;bottom:0;height:89px;background:#fff;border:1px solid rgba(0,0,0,.13);border-bottom:0;border-radius:30px 30px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:repeat(6,61px);padding:11px 12px 0}
+/* BNB 기본 스타일 — 시안 v2.2 · 탭 5개(모든 업태 동일) */
+.bnb{position:absolute;z-index:20;left:0;right:0;bottom:0;height:89px;background:#fff;border:1px solid rgba(0,0,0,.13);border-bottom:0;border-radius:30px 30px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:repeat(5,1fr);padding:11px 12px 0}
 .tb{position:relative;height:52px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;font-weight:600;font-size:12px;color:#4E5560;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .tb svg.on{display:none}.tb[aria-current="page"] svg.on{display:block}.tb[aria-current="page"] svg.off{display:none}
 .tb svg.off{margin-top:2px}
